@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Mritunjay Jha</h1>
 <h3 align="center">A passionate coder from India</h3>
 
-<img align="right" alt="Coding" width="400" src="https://devhumor.com/content/uploads/images/January2020/Food-coma-animation.gif">
+<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif">
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=mritunjay-2001&label=Profile%20views&color=0e75b6&style=flat" alt="mritunjay-2001" />
