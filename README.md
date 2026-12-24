@@ -1,27 +1,14 @@
 <h1 align="center">Hi 👋, I'm Mritunjay Jha</h1>
-<h3 align="center">A passionate coder from India</h3>
-
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif">
-
-<p align="left">
+<h3 align="center">A passionate coder from India</h3><img align="right" alt="Coding" width="400" src="./developer-world.gif"><p align="left">
   <img src="https://komarev.com/ghpvc/?username=mritunjay-2001&label=Profile%20views&color=0e75b6&style=flat" alt="mritunjay-2001" />
-</p>
-
-<p align="left">
+</p><p align="left">
   <a href="https://twitter.com/mritunjayjha526" target="blank">
     <img src="https://img.shields.io/twitter/follow/mritunjayjha526?logo=twitter&style=for-the-badge" alt="mritunjayjha526" />
   </a>
-</p>
-
-- 🔭 **Python & SQL Developer | Data Analytics | Automation | Android Development**
-- 📫 How to reach me **mritunjayjha526@gmail.com**
-
-<br clear="right">
-
-<h3 align="center">Languages and Tools:</h3>
-<hr>
-
-<p align="center">
+</p>- 🔭 Python & SQL Developer | Data Analytics | Automation | Android Development
+- 📫 How to reach me mritunjayjha526@gmail.com
+<br clear="right"><h3 align="center">Languages and Tools:</h3>
+<hr><p align="center">
   <a href="https://www.python.org/">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40" />
   </a>
@@ -58,12 +45,8 @@
   <a href="https://firebase.google.com/">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg" alt="Firebase" title="Firebase" width="40" height="40" />
   </a>
-</p>
-
-<h3 align="center">Additional Tools:</h3>
-<hr>
-
-<p align="center">
+</p><h3 align="center">Additional Tools:</h3>
+<hr><p align="center">
   <img src="https://img.shields.io/badge/Data%20Analytics-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Data Analytics"/>
   <img src="https://img.shields.io/badge/Python%20Automation-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Automation"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
@@ -75,17 +58,10 @@
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
   <img src="https://img.shields.io/badge/Room%20DB-6DB33F?style=for-the-badge&logo=android&logoColor=white" alt="Room DB"/>
 </p>
-
-<br>
-
 <p>
   <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mritunjay-2001&show_icons=true&locale=en&layout=compact&hide_progress=true&cache_seconds=86400" alt="mritunjay-2001" />
-</p>
-
-<p>&nbsp;
+</p><p>&nbsp;
   <img align="center" src="https://github-readme-stats.vercel.app/api?username=mritunjay-2001&show_icons=true&locale=en&cache_seconds=86400" alt="mritunjay-2001" />
-</p>
-
-<p>
+</p><p>
   <img align="center" src="https://streak-stats.demolab.com/?user=mritunjay-2001" alt="mritunjay-2001" />
 </p>
